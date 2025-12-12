@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FixMyCity — View Issues</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+  ⚙️ <span class="brand-text">FixMyCity</span>
+</a>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="report.html">Report Issue</a>
+      <a href="issues.html">View Issues</a>
+      <a href="stats.html">Statistics</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+  <section class="section">
+    <div class="container">
+
+      <h2>Recent Issues</h2>
+
+      <!-- FILTER BUTTONS -->
+      <div class="filter-row">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Potholes</button>
+        <button class="filter-btn">Streetlights</button>
+        <button class="filter-btn">Garbage</button>
+        <button class="filter-btn">Water Leaks</button>
+      </div>
+
+      <!-- Issues Grid -->
+      <div class="issues-grid">
+
+        <!-- CARD 1 -->
+        <div class="issue-card">
+          <div class="issue-header">
+            <h4>Pothole on MG Road</h4>
+            <span class="tag open">Open</span>
+          </div>
+          <p class="muted small">Reported • 2 hours ago · Category: Pothole</p>
+          <p class="desc">Large pothole near bus stand causing vehicle slowdown.</p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="issue-card">
+          <div class="issue-header">
+            <h4>Streetlight Not Working</h4>
+            <span class="tag progress">In Progress</span>
+          </div>
+          <p class="muted small">Reported • 1 day ago · Category: Streetlight</p>
+          <p class="desc">Pole 24 in Sector 12 remains dark at night.</p>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="issue-card">
+          <div class="issue-header">
+            <h4>Garbage Overflow</h4>
+            <span class="tag resolved">Resolved</span>
+          </div>
+          <p class="muted small">Reported • 3 days ago · Category: Garbage</p>
+          <p class="desc">Dustbin overflowing near main market.</p>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="issue-card">
+          <div class="issue-header">
+            <h4>Water Pipe Leakage</h4>
+            <span class="tag open">Open</span>
+          </div>
+          <p class="muted small">Reported • 4 hours ago · Category: Water Leak</p>
+          <p class="desc">Leak at junction causing road flooding.</p>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="issue-card">
+          <div class="issue-header">
+            <h4>Broken Footpath Tile</h4>
+            <span class="tag progress">In Progress</span>
+          </div>
+          <p class="muted small">Reported • 6 hours ago · Category: Public Property</p>
+          <p class="desc">Tile broken near City Mall entrance.</p>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="issue-card">
+          <div class="issue-header">
+            <h4>Illegal Dumping</h4>
+            <span class="tag open">Open</span>
+          </div>
+          <p class="muted small">Reported • 2 days ago · Category: Waste</p>
+          <p class="desc">Trash dumped behind Sector 8 school.</p>
+        </div>
+
+        <!-- CARD 7 -->
+        <div class="issue-card">
+          <div class="issue-header">
+            <h4>Traffic Signal Malfunction</h4>
+            <span class="tag progress">In Progress</span>
+          </div>
+          <p class="muted small">Reported • 5 hours ago · Category: Traffic</p>
+          <p class="desc">Red signal stuck, causing jams.</p>
+        </div>
+
+        <!-- CARD 8 -->
+        <div class="issue-card">
+          <div class="issue-header">
+            <h4>Street Dog Menace</h4>
+            <span class="tag resolved">Resolved</span>
+          </div>
+          <p class="muted small">Reported • 1 week ago · Category: Animal Control</p>
+          <p class="desc">Aggressive dogs near park area.</p>
+        </div>
+
+      </div>
+
+
+      <!-- Quick Actions -->
+      <h2 style="margin-top:40px;">Quick Actions</h2>
+      <div class="quick-actions">
+        <a href="report.html" class="action-card">📝 Report New Issue</a>
+        <a href="stats.html" class="action-card">📊 View Statistics</a>
+        <a href="#" class="action-card">⬇ Download Issues List</a>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© FixMyCity</div>
+    <div class="small">A community-driven civic reporting platform</div>
+  </div>
+</footer>
+
+</body>
+</html>

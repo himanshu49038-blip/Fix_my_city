@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FixMyCity — Report Issue</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+     <a href="index.html" class="brand">
+  ⚙️ <span class="brand-text">FixMyCity</span>
+</a>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="report.html">Report Issue</a>
+        <a href="issues.html">View Issues</a>
+        <a href="stats.html">Statistics</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2>Report an Issue</h2>
+
+        <form class="report-form" action="#" method="post" enctype="multipart/form-data" onsubmit="alert('This is a demo; implement backend to persist reports.'); return false;">
+          <label class="label">Issue Title</label>
+          <input type="text" name="title" placeholder="Pothole on MG Road" required>
+
+          <label class="label">Location</label>
+          <input type="text" name="location" placeholder="Enter address or drop a pin" required>
+
+          <label class="label">Category</label>
+          <select name="category" required>
+            <option value="">Select category</option>
+            <option>Pothole</option>
+            <option>Streetlight</option>
+            <option>Garbage</option>
+            <option>Water Leak</option>
+            <option>Other</option>
+          </select>
+
+          <label class="label">Describe the issue</label>
+          <textarea name="description" rows="6" placeholder="Provide details, nearby landmark, etc."></textarea>
+
+          <label class="label">Upload Photo (optional)</label>
+          <input type="file" accept="image/*" name="photo">
+
+          <div class="form-row">
+            <button class="cta primary" type="submit">Submit Issue</button>
+            <a class="cta" href="issues.html">View Reports</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© FixMyCity</div>
+      <div class="small">A community-driven civic reporting platform</div>
+    </div>
+  </footer>
+</body>
+</html>
